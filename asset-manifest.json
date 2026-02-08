@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/iloveueury/static/css/main.e603a19c.css",
+    "main.js": "/iloveueury/static/js/main.780e1543.js",
+    "static/media/our1.jpg": "/iloveueury/static/media/our1.e5aeea4f3f8a4a3e0c6e.jpg",
+    "static/media/our3.jpg": "/iloveueury/static/media/our3.e82993e30b1a9fd9719d.jpg",
+    "static/media/our2.jpg": "/iloveueury/static/media/our2.50415df2b49ece9036df.jpg",
+    "static/media/memory1.jpg": "/iloveueury/static/media/memory1.bd8ee5ad9e028df91dfb.jpg",
+    "static/media/hero.jpg": "/iloveueury/static/media/hero.4193bd841f53b4e4d855.jpg",
+    "static/media/memory3.jpg": "/iloveueury/static/media/memory3.f1089abb3d29ac428ad0.jpg",
+    "static/media/our4.jpg": "/iloveueury/static/media/our4.e2724e6b6bb08114b42d.jpg",
+    "static/media/memory2.jpg": "/iloveueury/static/media/memory2.8163971c55d7268f9a2e.jpg",
+    "static/media/memory4.jpg": "/iloveueury/static/media/memory4.bacbc994e934c503fd75.jpg",
+    "index.html": "/iloveueury/index.html",
+    "main.e603a19c.css.map": "/iloveueury/static/css/main.e603a19c.css.map",
+    "main.780e1543.js.map": "/iloveueury/static/js/main.780e1543.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e603a19c.css",
+    "static/js/main.780e1543.js"
+  ]
+}
