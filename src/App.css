@@ -1,0 +1,21 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+  --primary-pink: #f8bbd0;
+  --deep-pink: #ad1457;
+  --soft-pink: #fce4ec;
+  --warm-brown: #8d6e63;
+  --off-white: #fff5f7;
+  --white: #ffffff;
+}
+
+body {
+  background-color: var(--off-white);
+  color: var(--warm-brown);
+}

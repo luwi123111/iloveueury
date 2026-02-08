@@ -1,0 +1,200 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 85vh;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.65);
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(248, 187, 208, 0.2), rgba(173, 20, 87, 0.3));
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--white);
+  text-align: center;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+}
+
+.hero-content h2 {
+  font-size: 2.8rem;
+  margin-bottom: 1.2rem;
+  color: var(--deep-pink);
+}
+
+.hero-content p {
+  font-size: 1.3rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.song-player {
+  margin-top: 1.25rem;
+  display: flex;
+  justify-content: center;
+}
+
+.song-player iframe {
+  width: 100%;
+  max-width: 660px;
+  height: 80px;
+  border-radius: 12px;
+  border: none;
+}
+
+.heart-btn {
+  margin-top: 1rem;
+  background: transparent;
+  border: 2px solid rgba(173,20,87,0.15);
+  color: var(--deep-pink);
+  font-size: 1.6rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+}
+
+.modal-content {
+  position: relative;
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  max-width: 90%;
+  max-height: 90%;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+}
+
+.modal-image {
+  display: block;
+  max-width: 100%;
+  max-height: 70vh;
+  border-radius: 8px;
+}
+
+.thumbs {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+  justify-content: center;
+}
+
+.thumb {
+  width: 64px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.thumb:hover {
+  border-color: rgba(173,20,87,0.35);
+}
+
+.uploader {
+  margin-top: 0.6rem;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.upload-label {
+  font-size: 0.95rem;
+  color: var(--warm-brown);
+}
+
+.uploader input[type="file"] {
+  font-size: 0.9rem;
+}
+
+.floating-heart {
+  position: absolute;
+  color: var(--deep-pink);
+  font-size: 1.6rem;
+  animation: floatUp 2.4s ease forwards;
+  pointer-events: none;
+}
+
+.close-btn {
+  margin-top: 0.5rem;
+  background: var(--deep-pink);
+  color: #fff;
+  border: none;
+  padding: 0.45rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(1); opacity: 1 }
+  100% { transform: translateY(-30px) scale(1.1); opacity: 0.9 }
+}
+
+/* heart-piece thumbnails placed randomly in hero */
+.heart-piece {
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  border: 3px solid rgba(255, 160, 190, 0.95);
+  box-shadow: 0 8px 20px rgba(220,100,150,0.18);
+  cursor: pointer;
+  transform: translate(-50%, -50%);
+  z-index: 1001;
+  transition: left 0.35s ease, top 0.35s ease, transform 0.2s ease;
+
+  /* heart-shaped mask so the thumbnail appears as a heart */
+  -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29'><path fill='black' d='M23.6 0c-2.9 0-5.2 1.8-6.6 3.6C15.6 1.8 13.3 0 10.4 0 4.7 0 0 4.7 0 10.4 0 19 16 29 16 29s16-10 16-18.6C32 4.7 27.3 0 21.6 0z'/></svg>");
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 29'><path fill='black' d='M23.6 0c-2.9 0-5.2 1.8-6.6 3.6C15.6 1.8 13.3 0 10.4 0 4.7 0 0 4.7 0 10.4 0 19 16 29 16 29s16-10 16-18.6C32 4.7 27.3 0 21.6 0z'/></svg>");
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+
+  /* subtle pink tint behind images if image has transparency or fails */
+  background-color: #ffd1e6;
+}
+
+.heart-piece:active {
+  cursor: grabbing;
+}
+
+/* keep hero positioned relative for absolute children */
+.hero { position: relative; }
+
+@media (max-width: 768px) {
+  .hero-content h2 {
+    font-size: 2rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+}

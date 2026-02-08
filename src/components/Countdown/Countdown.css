@@ -1,0 +1,38 @@
+.countdown {
+	padding: 3rem 5%;
+	text-align: center;
+}
+
+.countdown h2 {
+	color: var(--deep-pink);
+	font-size: 2rem;
+	margin-bottom: 1.25rem;
+}
+
+.countdown-grid {
+	display: flex;
+	gap: 1rem;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.countdown-card {
+	background: var(--white);
+	padding: 1rem 1.25rem;
+	border-radius: 10px;
+	box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+	min-width: 90px;
+}
+
+.number {
+	color: var(--deep-pink);
+	font-size: 1.8rem;
+	font-weight: 700;
+}
+
+.label {
+	color: var(--warm-brown);
+	font-size: 0.9rem;
+}
+

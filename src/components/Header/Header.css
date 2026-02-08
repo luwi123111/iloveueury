@@ -1,0 +1,56 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: linear-gradient(135deg, var(--soft-pink) 0%, var(--primary-pink) 100%);
+  padding: 1.2rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.header-title h1 {
+  color: var(--deep-pink);
+  font-size: 1.8rem;
+  letter-spacing: 1px;
+}
+
+.header-title p {
+  font-size: 0.9rem;
+  color: var(--warm-brown);
+}
+
+.header-nav a {
+  color: var(--deep-pink);
+  text-decoration: none;
+  margin-left: 1.8rem;
+  font-size: 1rem;
+  position: relative;
+}
+
+.header-nav a::after {
+  content: '';
+  width: 0;
+  height: 2px;
+  background: var(--deep-pink);
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  transition: width 0.3s ease;
+}
+
+.header-nav a:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  .header-nav a {
+    margin: 0 1rem;
+  }
+}
